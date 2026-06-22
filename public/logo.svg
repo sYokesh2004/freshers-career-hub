@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200">
+  <!-- FH Icon -->
+  <g>
+    <rect x="0" y="0" width="120" height="120" rx="24" fill="#0B0F19" />
+    <text x="60" y="56" text-anchor="middle" font-family="Inter, Poppins, Arial, sans-serif" font-size="48" font-weight="700" fill="#FFFFFF">FH</text>
+    <rect x="34" y="78" width="52" height="6" rx="3" fill="#00E5BB" />
+  </g>
+  
+  <!-- Freshers Hub Text -->
+  <text x="150" y="70" font-family="Inter, Poppins, Arial, sans-serif" font-size="60" font-weight="700" fill="#0B0F19">Freshers Hub</text>
+  
+  <!-- Jobs + Career Growth Subtitle -->
+  <text x="150" y="110" font-family="Inter, Poppins, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="6" fill="#6B7C93">JOBS + CAREER GROWTH</text>
+</svg>
